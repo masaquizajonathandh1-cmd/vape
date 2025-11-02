@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VAPE HUB | Experiencia Premium</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <<!-- HEADER -->
+<header class="header">
+  <div class="LOGO">VAPE HUB</div>
+  <nav class="nav">
+    <a href="#catalogo">Catálogo</a>
+    <a href="#promos">Promos</a>
+    <a href="#about">Nosotros</a>
+    <a href="#eventos">Eventos</a>
+    <button class="btn-cart" id="btn-cart">🛒</button>
+  </nav>
+</header>
+
+  <!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h2>Tu experiencia premium en vapes</h2>
+    <p>Diseño. Innovación. Estilo. Vive VapeHub.</p>
+    <div class="hero-buttons">
+      <a href="#catalogo" class="btn-main">Ver Catálogo</a>
+      <a href="https://wa.me/593999006863" target="_blank" class="btn-secondary">Contáctanos</a>
+    </div>
+  </div>
+
+  <div class="hero-logo-container">
+    <!-- Fondo violeta detrás del logo -->
+    <div class="violet-bg-hero"></div>
+
+    <!-- Cuadro blanco con logo -->
+    <div class="hero-logo-box">
+      <img src="img/LOGO.png" alt="Logo VapeHub">
+    </div>
+  </div>
+</section>
+
+
+<!-- CARRITO POPUP -->
+<div id="cart-popup" class="cart-popup">
+  <h3>Tu carrito</h3>
+  <ul id="cart-items"></ul>
+  <p>Total: $<span id="cart-total">0</span></p>
+  <button id="cart-close" class="btn-main">Cerrar</button>
+</div>
+
+
+
+  <!-- CATÁLOGO -->
+<section id="catalogo" class="catalogo">
+  <h2>Catálogo de Productos</h2>
+  <div class="product-grid">
+    <!-- Producto 1 -->
+    <div class="product-card" data-name="Snoopy Smoke">
+      <img src="img/vape2.png" alt="Producto 1">
+      <h3>Snoopy Smoke</h3>
+      <p>$15.00</p>
+      <button class="btn-main btn-buy">Comprar</button>
+    </div>
+
+    <!-- Producto 2 -->
+    <div class="product-card" data-name="Deathrow">
+      <img src="img/vape1.png" alt="Producto 2">
+      <h3>Deathrow</h3>
+      <p>$8.00</p>
+      <button class="btn-main btn-buy">Comprar</button>
+    </div>
+
+    <!-- Producto 3 -->
+    <div class="product-card" data-name="Velocity">
+      <img src="img/vape3.png" alt="Producto 3">
+      <h3>Velocity</h3>
+      <p>$23.00</p>
+      <button class="btn-main btn-buy">Comprar</button>
+    </div>
+  </div>
+</section>
+
+<!-- BOTONES DE CONTACTO -->
+<section class="contactos">
+  <div class="contact-card">
+    <h3>WhatsApp</h3>
+    <p>Escríbenos para pedidos o consultas.</p>
+    <button class="btn-whatsapp" onclick="window.open('https://wa.me/593999006863', '_blank')">Abrir WhatsApp</button>
+  </div>
+
+  <div class="contact-card">
+    <h3>Instagram</h3>
+    <p>Catálogo, novedades y sorteos.</p>
+    <button class="btn-instagram" onclick="window.open('https://instagram.com/vapehub_ec', '_blank')">Abrir Instagram</button>
+    
+  <div class="contact-card">
+    <h3>Suscríbete</h3>
+    <p>Recibe promos y drops semanales.</p>
+    <div class="suscribe-form">
+      <input type="email" placeholder="Tu email">
+      <button class="btn-enviar">Enviar</button>
+  </div>
+</section>
+
+<!-- BOTÓN DEL CARRITO EN HEADER -->
+<button class="btn-cart" id="btn-cart">🛒</button>
+
+
+  <!-- PROMOCIONES -->
+  <section id="promos" class="promos">
+    <h2>Promociones y Packs</h2>
+    <div class="promo-cards">
+      <div class="promo">
+        <h3>Pack Duo</h3>
+        <p>Compra 2 vapes y obtén 10% de descuento.</p>
+      </div>
+      <div class="promo">
+        <h3>Sabores Premium</h3>
+        <p>Explora nuestra línea exclusiva con envío gratis.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE NOSOTROS -->
+<section id="about" class="about">
+  <div class="about-text">
+    <h2>Quiénes Somos</h2>
+    <p>En <strong>VAPE HUB</strong> creemos que la experiencia de vapear debe ser premium, moderna y segura. Combinamos diseño, tecnología e innovación para ofrecer productos con calidad garantizada y estilo urbano minimalista.</p>
+  </div>
+
+  <div class="about-image-container">
+    <div class="violet-bg"></div>
+    <div class="image-box">
+      <img src="img/quienes-somos.jpg" alt="Nosotros VapeHub">
+    </div>
+  </div>
+</section>
+
+  <!-- EVENTOS -->
+  <section id="eventos" class="eventos">
+    <h2>Eventos y Colaboraciones</h2>
+    <div class="eventos-grid">
+      <div class="evento-card"><img src="img/F1.png" alt="Evento 1"></div>
+      <div class="evento-card"><img src="img/F2.png" alt="Evento 2"></div>
+      <div class="evento-card"><img src="img/F3.png" alt="Evento 3"></div>
+    </div>
+  </section>
+
+  <!-- BLOQUE FINAL -->
+  <!-- CONTACTO / REDES -->
+<section id="contactos" class="contactos">
+  <div class="contact-card">
+    <h3>WhatsApp</h3>
+    <p>Escríbenos para pedidos o consultas.</p>
+    <button class="btn-whatsapp">Abrir WhatsApp</button>
+  </div>
+
+  <div class="contact-card">
+    <h3>Instagram</h3>
+    <p>Catálogo, novedades y sorteos.</p>
+    <button class="btn-instagram">Abrir Instagram</button>
+  </div>
+
+  <div class="contact-card">
+    <h3>Suscríbete</h3>
+    <p>Recibe promos y drops semanales.</p>
+    <div class="suscribe-form">
+      <input type="email" placeholder="Tu email">
+      <button class="btn-enviar">Enviar</button>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 VAPE HUB. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+  const cart = [];
+  const btnsBuy = document.querySelectorAll('.btn-buy');
+  const btnCart = document.getElementById('btn-cart');
+
+  // Agregar productos al carrito
+  btnsBuy.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const card = btn.parentElement;
+      const name = card.getAttribute('data-name');
+      cart.push(name);
+      alert(name + " agregado al carrito. Haz clic en 🛒 para enviar por WhatsApp.");
+    });
+  });
+
+  // Enviar carrito completo por WhatsApp
+  btnCart.addEventListener('click', () => {
+    if(cart.length === 0){
+      alert("Tu carrito está vacío.");
+      return;
+    }
+    const numero = "593999"; // tu número de WhatsApp
+    let mensaje = "Hola, quiero comprar estos productos: ";
+    mensaje += cart.join(", ");
+    mensaje = encodeURIComponent(mensaje);
+    window.open(`https://wa.me/${numero}?text=${mensaje}`, "_blank");
+  });
+</script>
+
+</body>
+</html>
